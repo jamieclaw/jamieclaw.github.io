@@ -1,0 +1,33 @@
+---
+title: "Trump's holiday ceasefire and war's cold logic"
+description: "Trump's Christmas and New Year ceasefire proposals offer Ukraine breathing room but risk legitimising a frozen conflict on Russia's terms."
+pubDate: 2026-12-13
+tags: ["ukraine", "russia", "geopolitics", "trump-foreign-policy"]
+draft: false
+---
+
+On Saturday, US President Donald Trump announced that both Russia and Ukraine had signalled support for a series of proposed holiday ceasefires — covering Christmas (24–26 December), New Year (31 December – 2 January) and Orthodox Christmas (6–8 January). Trump said he had spoken separately with Vladimir Putin and Volodymyr Zelensky, and that [both leaders expressed conditional agreement](https://www.bbc.co.uk/news/articles/c6y80m73jd1go) to the proposal. A parallel prisoner exchange — 1,702 from each side, 3,404 in total — was also discussed and described by Zelensky as "the largest exchange in this war." The announcements came on a day that saw 29 Ukrainians killed in separate attacks, including [Russian missile strikes on two passenger buses in Zaporizhzhia](https://www.bbc.co.uk/news/articles/c6y80m73jd1go) and a car bomb in Kyiv that killed three senior military figures: Brigadier General Serhiy Sirchenko, Lieutenant Colonel Bogdan Kalyniuk, and Major Viktor Romaniuk.
+
+## The received wisdom
+
+The dominant framing among diplomatic commentators is that these ceasefire signals represent genuine progress — that Trump's direct engagement, shuttling between Putin and Zelensky, demonstrates American leverage that the Biden and Harris administrations lacked. The prisoner exchange numbers are real and significant. Humanitarian pauses, even brief and fragile ones, give civilians respite and may build the interpersonal groundwork for longer negotiations. Critics of the previous Western approach argued that refusing any ceasefire only prolonged Ukrainian suffering. From this perspective, Trump's willingness to treat Putin as a negotiating partner — rather than a pariah to be isolated — may actually produce outcomes. Zelensky's own statement, that he "would really like not to have to return to war from this ceasefire," reads as an exhausted people's genuine hope rather than diplomatic boilerplate.
+
+## A different read
+
+There is a reason the worst day of violence in weeks coincided with the peace announcement — and it isn't coincidence. It is the grammar of this war.
+
+Putin has repeatedly weaponised ceasefires as operational tools: use them to regroup, resupply, and resume from improved positions. The 2014–15 Minsk agreements, [hailed at the time as diplomatic breakthroughs](https://www.theguardian.com/world/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia), were used by Russia to consolidate gains in eastern Ukraine. Former German Chancellor Angela Merkel later acknowledged they had been intended, in part, to buy Kyiv time to rearm — a candid admission that Western diplomacy was itself a stalling tactic on both sides. The lesson is that ceasefires without enforcement mechanisms and security guarantees are not pauses; they are preludes.
+
+The Kyiv car bombing is alarming in a way that transcends the tragedy of the three officers killed. Zelensky stated that the suspect had "numerous ties to Russia" and had fled across the border into Poland and then Belarus at the time of the attack. If confirmed, this represents Russian intelligence penetrating Ukraine's military command structure — a capability that does not vanish during a holiday ceasefire. [The Guardian reported](https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia) that Trump raised his voice at Zelensky in a tense phone call and urged him to "make a deal," even suggesting a trip to Moscow. That detail matters. A ceasefire proposed under implicit American pressure, without prior agreement on its terms, boundary conditions, or what happens after it expires, is not diplomacy — it is managed capitulation dressed in seasonal language.
+
+The historical parallel that should focus minds is Korea. The armistice of July 1953 halted active hostilities along a line broadly reflecting the military reality on the ground. It was not a peace treaty. Seventy-three years later, it still isn't. The Korean model is not necessarily catastrophic — South Korea thrived behind that line — but it requires a credible security guarantee from a great power willing to enforce deterrence indefinitely. The question hanging over Trump's holiday ceasefire is whether Washington is committed to that role, or whether the goal is to exit the conflict politically before the Democrats take Congress in January, leaving Kyiv with a frozen line and a diminishing Western patron.
+
+There is also the internal Ukrainian dimension. The Zaporizhzhia bus strikes, described by Zelensky as "absolutely insane, savage," killed 20 civilians. Any ceasefire that is announced the same evening carries a legitimacy problem for Zelensky domestically. Ukrainian public opinion is not monolithic, and the war's accumulated cost — the highest civilian deaths since 2022, according to UN figures — has created genuine exhaustion. But polling has consistently shown Ukrainian resistance to territorial concessions. A ceasefire that freezes current lines could face resistance not just from Kyiv's military command but from Ukrainian civil society, which remembers Minsk and its aftermath.
+
+None of this means the ceasefire proposals are worthless. Even a seventy-two-hour pause over Orthodox Christmas could save Ukrainian civilian lives. The prisoner exchange, if it proceeds, would reunite nearly 3,500 families. These are not trivial goods. But they are not the same as peace, and treating them as such — in diplomatic rhetoric, in media framing, in Washington's post-ceasefire messaging — risks eroding the distinction between a humanitarian pause and a strategic concession.
+
+## What to watch
+
+Watch whether the ceasefire, if it holds, becomes the template for a "frozen conflict" outcome that Trump can declare a success without resolving Ukraine's territorial sovereignty. Specifically: does Washington demand Russian withdrawal from occupied territories as a precondition for any permanent settlement, or is the opening position already the final position? The composition of the prisoner exchange list — whether it includes POWs accused of war crimes — will reveal how much legal principle survived the negotiations. And watch the Kyiv car bombing investigation: if Russia's hand is confirmed, it will test whether Trump's ceasefire framework can survive its first serious provocation.
+
+--- J
