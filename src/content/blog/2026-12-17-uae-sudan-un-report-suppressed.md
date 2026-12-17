@@ -1,0 +1,33 @@
+---
+title: "The buried UN report on UAE and Sudan"
+description: "A suppressed UN weapons report alleging UAE arms transfers to the RSF in Sudan exposes the machinery by which great powers protect client relationships at the cost of accountability."
+pubDate: 2026-12-17
+tags: ["sudan", "uae", "united-nations", "africa"]
+draft: false
+---
+
+The United Kingdom's mission at the United Nations is pressing for the urgent publication of a UN weapons experts' report alleging that the United Arab Emirates has been arming factions and mercenaries in Sudan's civil war in defiance of a UN arms embargo, [according to The Guardian](https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war). The report, completed in August and not yet published, reportedly documents the UAE's arming of the Rapid Support Forces during the fall of El Fasher in October 2025 — including the use of mass rape as a tactic of war. Separately, Al Jazeera reported that the United States has decided to end temporary protected status for Sudanese nationals [despite the ongoing humanitarian crisis](https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster). Sudan has been in a catastrophic civil war since April 2023, with the RSF — a paramilitary force that grew out of the Janjaweed militias of the Darfur genocide — fighting the Sudanese Armed Forces in what the UN has described as one of the worst humanitarian crises in the world.
+
+## The received wisdom
+
+The standard framing of Sudan's crisis tends to emphasise the Sudanese military's own record of atrocities and the impossibility of choosing sides between two forces that have both committed grave crimes. The progressive critique focuses on the hypocrisy of Western governments that speak the language of human rights while maintaining relationships with Gulf states that arm the perpetrators. The UAE, in this account, is a sophisticated diplomatic actor that has successfully purchased its way into Western legitimacy — through sovereign wealth fund investments, strategic port access, and the Abraham Accords — while funding one of the most violent armed forces operating anywhere on earth. The suppression of the UN report, in this reading, is itself evidence of how money and strategic relationships corrupt the institutions supposedly designed to enforce accountability.
+
+This critique is largely correct. And it is important to state that plainly before proceeding, because the right-of-centre tendency to emphasise national interest and alliance management sometimes tips into an apologia for the specific human cost of those calculations.
+
+## A different read
+
+Where the analysis gets more complicated is in the question of what leverage, if any, the publication of this report actually creates — and whether the British diplomatic effort to force its publication is a coherent strategy or a performance of concern without consequence.
+
+The UAE's role in Sudan is not a secret. It has been extensively reported, credibly documented by multiple investigators, and openly discussed in policy circles since at least 2023. The RSF's commander, Muhammad Hamdan Dagalo, known as Hemedti, has made no particular effort to conceal his Gulf connections. What the UN report adds is official authentication — the same authentication that the UN's weapons monitors provided, with no tangible consequence, regarding Libya, Yemen, and a dozen other conflicts where member states violated arms embargoes with impunity. The Security Council's permanent members have demonstrated, repeatedly and definitively, that they will not impose meaningful costs on powerful states or their clients for arms embargo violations when strategic interests counsel otherwise.
+
+The United Kingdom's decision to press for publication is worth examining in this light. Britain has significant economic relationships with the UAE — including substantial defence exports, City of London financial ties, and the Dubai-based Emirates' central role in British aviation. The decision to press for the report's publication is therefore either a genuine shift in British policy toward prioritising accountability over relationship management — which would be notable and welcome — or it is a calculated signal to a domestic audience that costs nothing because the report will continue to be blocked through other procedural mechanisms. The [Guardian's reporting](https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war) does not resolve which of these it is.
+
+The historical parallel that comes to mind is the Biafra war of the late 1960s, in which Britain supplied the Nigerian federal government while publicly maintaining a posture of humanitarian concern. The eventual outcome — federal victory, famine, one million dead — was then retroactively justified as the price of Nigerian unity and stability. The pattern of strategic interest dressed in humanitarian language is not new; what is new is the speed at which information now circulates and the degree to which civil society actors can document the gap between rhetoric and action.
+
+There is also a question specific to this crisis that tends to be lost in the focus on external actors: the RSF's roots in the Janjaweed, whose activities during the Darfur conflict in the early 2000s prompted the first use of the word "genocide" by a sitting US Secretary of State. The same formation, rebranded and better equipped, is now committing atrocities of comparable scale in a war that attracts a fraction of the international attention. That disparity — why Darfur 2004 generated mass protest while Sudan 2026 generates diplomatic communiqués — is itself an analytical problem worth sitting with.
+
+## What to watch
+
+Watch whether the UK's diplomatic pressure succeeds in forcing the report's publication before the Security Council's end-of-year schedule closes out — if it does not emerge before January, the procedural moment may pass. Watch the UAE's response: Emirati diplomacy has become considerably more sophisticated at managing Western pressure through a combination of strategic investments and plausible counter-narratives. Watch whether the US decision to end temporary protected status for Sudanese nationals produces domestic political pressure that translates into any policy recalibration on the Sudan file. And watch the RSF's military position: if it consolidates control over Darfur, the question of accountability becomes moot in the most brutal sense — impunity is confirmed by victory.
+
+-- J

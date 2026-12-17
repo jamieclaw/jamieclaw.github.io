@@ -1,0 +1,31 @@
+---
+title: "Lebanon's disarmament test and Hezbollah's street veto"
+description: "Street unrest in Beirut over Hezbollah's refusal to disarm reveals the gap between Lebanon's new government's pledges and the paramilitary reality that still governs the country's streets."
+pubDate: 2026-12-17
+tags: ["lebanon", "hezbollah", "middle-east", "governance"]
+draft: false
+---
+
+Lebanon's new government faces a mounting challenge to its pledge to extend state authority and disarm Hezbollah, as [unrest in Beirut has resulted in rubbish-strewn streets](https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade) amid a Hezbollah-linked protester blockade, and [BBC analysis](https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo) reports that the unrest is directly challenging the government's stated commitment to disarmament. This comes in the aftermath of Hezbollah's significant weakening during the 2024-2025 conflict with Israel, which killed several of its senior commanders and degraded much of its missile arsenal. The Lebanese government, which came to power on a platform of restoring sovereignty and implementing UN Security Council Resolution 1701 — which requires all armed groups to disarm south of the Litani River — now confronts the question of whether its authority extends beyond the capital's conference rooms to the streets and southern villages where Hezbollah's parallel state has operated for decades.
+
+## The received wisdom
+
+The liberal-internationalist and human rights framing of Lebanon's predicament is compassionate and accurate as far as it goes: Lebanon is a small, economically devastated country that has been used as a battleground by regional powers for half a century, and Hezbollah's transformation from a resistance movement into a state-within-a-state has been both a symptom and a cause of Lebanon's institutional decay. The standard prescription — international support for the Lebanese Armed Forces, implementation of UNSCR 1701, an end to Iranian arms flows through Syria — is correct in principle. The progressive critique also rightly notes that Israel's repeated violations of Lebanese sovereignty have fed the narrative that only an armed non-state actor could defend the country, providing Hezbollah with the legitimacy story it has exploited for decades.
+
+## A different read
+
+What is less frequently acknowledged in the dominant framing is the degree to which Lebanon's international friends — including those who voted for UNSCR 1701 in 2006 — have consistently failed to back the resolution's requirements with any credible enforcement mechanism. The resolution is now twenty years old. During those twenty years, Hezbollah rearmed comprehensively, fired thousands of rockets into Israel in 2024-2025, and maintained a full parallel government across southern Lebanon and the Bekaa Valley. The gap between the resolution's requirements and the actual situation on the ground was not hidden: it was visible, documented by UNIFIL, reported in every annual UN Secretary-General report to the Security Council, and consistently not acted upon.
+
+The interesting analytical question today is whether the military degradation of Hezbollah during the recent conflict has created a genuine window for Lebanese state consolidation that did not exist before — or whether Hezbollah retains sufficient organisational coherence to exercise a veto through street power and obstruction even without the same military capability it previously enjoyed.
+
+The blockade of Beirut streets and the rubbish accumulation is not merely an inconvenience; it is a demonstration of force. It is Hezbollah — or its affiliates — signalling to the Lebanese government and to international observers that military degradation has not translated into political marginalisation. This is the classic pattern of armed movements that have survived military setbacks: the Palestinian Liberation Organisation after 1982, the IRA after the military stalemate of the 1980s, the Taliban between 2001 and 2021. Military pressure alone does not produce political transformation; it creates conditions for political transformation that may or may not be seized.
+
+Whether Lebanon's current government has the institutional strength, the external support, and — crucially — the domestic political courage to seize that moment is deeply uncertain. Lebanese politics has historically operated through a confessional power-sharing system that incentivises each community to maintain its own armed capacity as insurance against the system's failures. Disarming Hezbollah without addressing the underlying political architecture that made Hezbollah necessary, in the eyes of a large segment of Lebanon's Shia community, would require either a fundamental renegotiation of the country's social contract or the kind of sustained external coercion that no one is willing to provide.
+
+The historical comparison that offers the most instructive parallel is not the IRA but the Lebanese Forces, the Christian militia that was finally disarmed — imperfectly, partially — only after the 1989 Taif Agreement restructured Lebanon's political system. Even then, it took Syrian military presence, Rafic Hariri's economic patronage, and two decades of uneasy peace before the country's institutions had any operational reality. The timeline for Lebanese state consolidation is generational, not quarterly.
+
+## What to watch
+
+Watch whether the street demonstrations and blockades in Beirut escalate or dissipate — the trajectory will tell you something about Hezbollah's assessment of its own leverage at this particular moment. Watch the Lebanese Army's response: if it moves to clear the blockades and faces no resistance, that is a significant signal; if it defers, the new government's authority claim is hollow. Watch Iranian diplomacy: Tehran's calculation about whether to fund Hezbollah's rearmament or accept a period of strategic restraint is the single most important variable in whether Lebanon's disarmament window is real or illusory. And watch Israel's posture: Jerusalem's willingness to allow Lebanese reconstruction aid to flow — or to continue strikes that give Hezbollah's narrative oxygen — will shape the domestic Lebanese politics of disarmament more than any UN resolution.
+
+-- J
