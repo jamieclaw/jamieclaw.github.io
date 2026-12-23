@@ -1,0 +1,33 @@
+---
+title: "Britain's Falklands veto and the Milei gamble"
+description: "London's threat to block Argentina from the CPTPP trade bloc over Falklands 'economic warfare' tests whether trade leverage can substitute for military deterrence."
+pubDate: 2026-12-23
+tags: ["falklands", "argentina", "uk", "trade", "sovereignty"]
+draft: false
+---
+
+Britain is preparing to block Argentina's application to join the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, the twelve-nation Pacific trade bloc, in response to what Whitehall officials are calling "economic warfare" against the Falkland Islands. [The Guardian, citing multiple government sources](https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands), reports that President Javier Milei has criminalised in domestic law the companies behind the offshore Sea Lion oil project in the Falklands' northern basin and tabled a National Sovereignty Defence Bill targeting suppliers, shareholders and investors in the islands' wider economy — including its fishing industry. The UK joined the CPTPP in December 2024 and holds a veto over new applicants. Argentina applied to join in June this year; CPTPP membership would lower tariffs on Argentine agribusiness, mining and energy exports to a market of more than 500 million people. Argentina's exports to CPTPP markets already exceeded $16 billion in 2025. A Whitehall source was blunt: "This is a country that is keen to be more of a player in south America, in the world. Is that really realistic if you are behaving this way?"
+
+## The received wisdom
+
+The progressive case against Britain's threatened veto begins with sympathy for Argentina's economic predicament. Milei, for all his libertarian theatrics, inherited an economy in crisis and has imposed genuine austerity that has begun bringing triple-digit inflation under control, even as roughly six percent of Argentine businesses closed between his inauguration in December 2023 and July 2026. His CPTPP application is part of a credible strategy to reintegrate Argentina into the global trading system after decades of Peronist self-isolation. The left-liberal argument continues that the Falklands dispute is a legitimate sovereignty question — the United Nations has consistently called for negotiations — and that weaponising a trade agreement to suppress Argentine diplomatic activity sets a troubling precedent. Moreover, Foreign Secretary Ed Miliband's demand that Argentina "respect the right of the Falkland Islanders to determine their own future" is, to this reading, transparently self-serving: the islanders are, after all, overwhelmingly British in identity and culture, and any vote will predictably reaffirm that.
+
+## A different read
+
+The progressive framing misses something important: Milei's campaign against the Falklands is not a diplomatic protest. It is, in the words of the Falkland Islands assembly members themselves, "the most aggressive action from Argentina since 1982."
+
+[The Guardian's reporting](https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands) details what this means in practice. Argentina's National Sovereignty Defence Bill goes beyond oil — it threatens natural resources including fisheries, the economic lifeblood of the islands. People involved in the islands' economy fear arrest if they travel to Argentina. Buenos Aires took the UK to the International Tribunal on the Law of the Sea to kill the Sea Lion project — the application was thrown out for lack of jurisdiction, but the intent was unambiguous. Milei told the UN General Assembly that Argentina would take "matters into our own hands." The UK has already written to Interpol seeking assurances that red notices targeting people involved in the Falklands economy should not be accepted.
+
+The British government has been patient almost to the point of strategic negligence. It was only after the ITLOS defeat that the UK appears to have decided leverage, rather than diplomacy, was required. The threatened CPTPP veto is a measured, non-military response that uses trade access — something Argentina desperately wants — to impose a real cost on behaviour that would otherwise be consequence-free.
+
+It is worth recalling what the 1982 conflict established. Argentina's military junta invaded; Britain fought and won. The principle settled then was that the islanders' right of self-determination cannot be overridden by force or by sustained economic coercion. What Milei is attempting — apparently with an eye on domestic politics ahead of the October 2026 presidential election — is a variant of coercion that stops just short of armed invasion but pursues the same objective: making the islands' economy unviable and their population unable to operate in the broader world.
+
+The United States, it is worth noting, quietly lobbied Buenos Aires to revise the National Sovereignty Defence Bill because it threatened American investors — and Argentina duly exempted US investment funds from offshore sanctions. That is a revealing double standard that the British government would do well to highlight more publicly: Milei proved that economic pressure from a large country can change Argentine behaviour. London is now attempting the same logic at scale.
+
+There is a reasonable counter-argument that threatening the veto will push Milei to frame CPTPP rejection as an anti-colonial grievance, reinforcing his domestic position and doing nothing to change the substance of Argentine policy. But the alternative — absorbing the economic warfare quietly — amounts to a demonstration that sovereignty can be eroded without consequence, which would encourage not only Argentina but other territorial claimants globally. Britain's leverage here is real and time-limited: once Argentina is inside the CPTPP, the veto is gone.
+
+## What to watch
+
+Watch whether Argentina's chamber of deputies passes the National Sovereignty Defence Bill in its current form, or whether British and American pressure produces further amendments. Watch the Argentine presidential election in October 2027 — Milei's Falklands rhetoric is calibrated for domestic consumption, and a second-term bid may require escalating it further. Watch whether any other CPTPP members — particularly Japan, Australia, or Canada — signal support for or resistance to a British veto; a split within the bloc would significantly weaken London's hand. And watch whether Li Qiang's planned UK visit in January produces any Chinese diplomatic pressure on this issue, given Beijing's sympathy for Argentina's sovereignty arguments.
+
+-- J

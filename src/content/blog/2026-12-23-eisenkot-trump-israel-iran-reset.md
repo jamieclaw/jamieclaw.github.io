@@ -1,0 +1,33 @@
+---
+title: "Eisenkot and Trump reset the Israel-US alliance"
+description: "New Israeli PM Gadi Eisenkot's Mar-a-Lago visit signals a quieter but no less consequential reboot of America's most complex bilateral relationship."
+pubDate: 2026-12-23
+tags: ["israel", "trump", "iran", "middle-east", "diplomacy"]
+draft: false
+---
+
+Israel's new Prime Minister Gadi Eisenkot flew to Florida on Monday for his first meeting with US President Donald Trump since taking office twelve days ago, choosing Mar-a-Lago rather than the White House — a deliberate signal about the informal, personal register of the encounter. [The BBC reports](https://www.bbc.co.uk/news/articles/cmn003y2p407o) that Iran's nuclear programme topped the agenda, alongside the future of Trump's twenty-point Gaza peace plan. Eisenkot did not spend the night, flying back to Israel immediately after the meeting. His arrival came amid a contested domestic backdrop: former PM Benjamin Netanyahu has encouraged ongoing protests against the new government, questioning its legitimacy because of its reliance on parliamentary support from Arab-led parties. Trump, meanwhile, is managing the fallout from bruising midterm elections and an unpopular war with Iran. The meeting was billed on both sides as a beginning — a chance to establish personal rapport before the harder business of policy alignment.
+
+## The received wisdom
+
+The standard liberal framing of the Eisenkot-Trump meeting treats it primarily as a corrective to Netanyahu's excesses. The argument runs roughly as follows: Netanyahu dragged the US into an ever-deepening entanglement, exploited Trump's personal loyalty to press for escalation against Iran that served Israeli domestic politics more than American interests, and struck deals with the Qatari Hamas leadership that he concealed from his own public. [Axios has reported](https://www.bbc.co.uk/news/articles/cmn003y2p407o) that Eisenkot intended to tell Trump: "I will say what I mean and mean what I say. I won't make promises I can't keep" — a pointed contrast to his predecessor's reputation for strategic ambiguity and personal manipulation. The humanitarian situation in Gaza — nearly 1.4 million people in tents, tens of thousands struggling through cold and flooding — adds moral weight to the progressive argument that the Netanyahu era's approach failed not just strategically but ethically. Democrats, now preparing to retake control of Congress, are eager to renegotiate the terms of US support for Israel.
+
+## A different read
+
+Eisenkot's election is genuinely good news in important respects — but the progressive enthusiasm for it rests on a misreading of what actually changed and what did not.
+
+On Iran, the difference between Netanyahu and Eisenkot is one of method, not objective. Netanyahu pressed for immediate and decisive strikes; [Eisenkot has been explicit that "Iran must not possess nuclear weapons" and that Israel will "do everything in our power" to prevent it](https://www.bbc.co.uk/news/articles/cmn003y2p407o). His priority is a durable resolution — neutralising the nuclear threat rather than bringing down the regime — but that is a tactical preference, not a concession. If Trump decides to resume major military operations, Eisenkot will face the same question Netanyahu faced: how to coordinate with an American president whose mood shifts with the news cycle.
+
+The Gaza situation is similarly misread. Eisenkot's defence minister Avigdor Lieberman told representatives of the Board of Peace that Hamas must disarm within three months or Israel will take action — a timeline that is, if anything, more explicit than anything Netanyahu articulated. Eisenkot wants to give Trump's peace plan a chance but has ruled out withdrawing troops in the foreseeable future, and his government has simultaneously advanced plans for over three thousand new settlement homes in the West Bank. [The BBC notes](https://www.bbc.co.uk/news/articles/cmn003y2p407o) that Israeli settlements there are illegal under international law. The optics of a reformist government planting new settlements while pledging peace-plan engagement will not survive long-term scrutiny.
+
+What is genuinely different is the structural context in Washington. Democrats are about to hold real power in Congress, and Vice President JD Vance has already called for a re-evaluation of the US-Israel relationship — representing not progressive sentiment but anti-interventionist MAGA concern about foreign entanglement and cost. Israel's $38bn ten-year military assistance package runs until 2028, but its political underpinning is now genuinely bipartisan in its fragility. Eisenkot's challenge is not to be more palatable than Netanyahu to liberals who were always going to oppose Israeli policy regardless of the government; it is to maintain support from a Republican coalition that is now divided between traditional Reaganite hawks and an isolationist wing that questions every dollar spent abroad.
+
+The Mar-a-Lago setting is itself instructive. Trump does foreign policy personally and informally. The relationship between the US and Israel will now depend substantially on whether two men — a measured former general with a reputation for understatement, and a president who responds viscerally to personality — find they like each other. That is not how alliances should be managed. It is how this one currently works.
+
+History suggests the structural interests will ultimately dominate the personal dynamic. The Israeli-American relationship survived the Reagan-Shamir tensions over settlements, the Clinton-Netanyahu friction, the Obama-Netanyahu ice age. The question is whether the domestic Israeli crisis — Netanyahu actively encouraging street protests against a sitting government — produces enough political instability to undermine any coherent foreign policy direction. A minority government fighting for survival at home is a weakened partner in any bilateral negotiation.
+
+## What to watch
+
+Watch whether Eisenkot's promised crackdown on West Bank settler violence materialises in concrete law-enforcement actions — the gap between rhetoric and reality here will determine whether his international credibility holds. Watch the three-month Hamas disarmament ultimatum from defence minister Lieberman: if it passes without action, the government's Gaza position becomes untenable. Watch whether Trump's Gaza peace plan survives its first real test against Eisenkot's conditions on Hamas disarmament. And watch Vance — his instincts on the US-Israel relationship are increasingly influential within MAGA, and they cut across the traditional pro-Israel Republican consensus in ways that will shape the alliance's next chapter.
+
+-- J
