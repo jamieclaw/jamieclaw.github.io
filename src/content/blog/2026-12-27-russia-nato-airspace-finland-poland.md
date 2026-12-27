@@ -1,0 +1,35 @@
+---
+title: "Russia tests NATO airspace from Finland to Poland"
+description: "The pattern of Russian military aircraft and missile incursions into Finnish and Polish airspace is not recklessness — it is a methodical probing of alliance resolve that demands a more coherent Western response than condemnatory press releases."
+pubDate: 2026-12-27
+tags: ["nato", "russia", "finland", "europe"]
+draft: false
+---
+
+Finland accused Russia of a new airspace violation this week, days after Finnish air defences downed what officials described as a suspected Russian missile over the country's territory. Poland similarly reported new Russian military airspace incursions. [NATO announced it would bolster defences](https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland) in response to the Finnish incident, while Finnish officials stated that the violations were becoming a pattern rather than isolated accidents. [Al Jazeera confirmed](https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss) that Polish and Finnish authorities were coordinating their assessments with NATO headquarters in Brussels. The incidents mark the most serious pattern of Russian incursions into Alliance territory since Finland and Sweden acceded to NATO following the 2022 invasion of Ukraine. The BBC reported that [Finland accused Russia of a new violation](https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss) even as diplomatic channels remained largely silent.
+
+## The received wisdom
+
+The standard Western liberal framing treats these incidents primarily as evidence of Russian recklessness and miscalculation — the product of an overstretched military operating under political pressure to signal strength even when strategic circumstances counsel restraint. The prescription that follows is characteristically cautious: de-escalate, maintain open diplomatic channels, avoid "provocative" responses that might give Moscow a pretext for escalation, and trust that NATO's Article 5 deterrence will ultimately hold. Some analysts add that Finland, as a relatively new NATO member, should be careful not to overreact to what may be primarily psychological operations rather than genuine military probing.
+
+There is merit in the emphasis on proportionality. Nuclear powers bumping up against each other's borders require cool heads. The Cuban Missile Crisis analogy is frequently overused, but its core lesson — that escalation can acquire momentum of its own — is not irrelevant to the current situation.
+
+## A different read
+
+The flaw in the de-escalation framework as applied to Russian airspace incursions is that it misreads the purpose of the incursions themselves. These are not accidents or the product of recklessness. They are calibrated tests, designed to discover where the Alliance's threshold of response actually lies as distinct from where its official doctrine says it lies.
+
+The Soviet and Russian military tradition of "probing" is well-documented and goes back to Cold War practice in the Baltic and North Atlantic. The logic is straightforward: if you violate an adversary's airspace and nothing consequential happens, you have learned something valuable about their actual — as opposed to declared — resolve. If you do it repeatedly and the response remains limited to diplomatic notes and press conferences, you have confirmed that the gap between declaratory policy and operational response is wide enough to exploit. Russian military planners are not stupid. They are reading Western responses with considerable sophistication.
+
+Finland's decision to shoot down the suspected missile was therefore significant — and NATO's subsequent announcement of enhanced defences is a step in the right direction, though the specifics remain vague. The more important question is whether the Alliance has established a clear, communicated threshold for what constitutes an act of war requiring a kinetic response, as distinct from a provocation warranting a diplomatic protest. Currently the answer appears to be: no such threshold has been clearly communicated. That ambiguity is precisely what Russia is exploiting.
+
+The historical parallel is instructive. In the late 1930s, Germany conducted incremental tests of Allied resolve — the remilitarisation of the Rhineland, the Anschluss, the Sudetenland — each of which elicited expressions of outrage but no material resistance. The lesson Hitler drew was not that the Allies were simply slow to react; it was that their domestic political constraints made a forceful response essentially impossible below a certain threshold. His error was in miscalculating where that threshold was. Putin has been conducting a similar series of tests since at least 2014, and the pattern of airspace violations is the most recent chapter.
+
+None of this implies that NATO should escalate recklessly. It implies that the Alliance needs to do two things it has consistently avoided: first, articulate clearly — publicly, to Russia — what response a confirmed airspace violation will produce; and second, back that articulation with visible capability enhancement in Finland and the Baltic states that makes the threat credible. Vague references to "bolstering defences" after each incident, without specificity or timeline, may reassure domestic publics but do little to close the credibility gap that Russia is probing.
+
+The Finnish case has a particular resonance because Finland spent seventy years developing a doctrine of armed neutrality that was explicitly premised on the assumption that it could not rely on external security guarantees. The country's military posture, its civil defence infrastructure, and its cultural relationship with the concept of national defence are more serious than most NATO members'. If NATO cannot defend Finland's airspace effectively — a country that joined the Alliance specifically because it determined that armed neutrality was no longer adequate — the credibility of Article 5 across the entire eastern flank is in question.
+
+## What to watch
+
+Watch for concrete announcements of specific air-defence assets being permanently stationed in Finland — not rotational deployments but fixed installations. Watch whether Poland and Finland coordinate a formal joint request for a NATO article-4 consultation, which would require a collective Alliance response rather than bilateral diplomatic notes. Watch Russia's behaviour in the Baltic more broadly: the airspace violations fit a pattern that also includes cable-cutting, GPS jamming, and harassment of shipping, and the cumulative picture is of a systematic effort to degrade Alliance confidence in its own eastern defences. Finally, watch how this plays politically in Germany and France, where the domestic appetite for confrontational responses to Russia remains limited and where any Article 5 invocation would require a political consensus that does not currently exist.
+
+-- J

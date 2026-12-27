@@ -1,0 +1,37 @@
+---
+title: "North Korean missiles over Kyiv after Christmas truce"
+description: "Russia's use of North Korean ballistic missiles on Kyiv the moment the Christmas ceasefire lapsed signals a new triangular axis in European warfare that Western strategy has yet to reckon with."
+pubDate: 2026-12-27
+tags: ["ukraine", "russia", "north-korea", "nato"]
+draft: false
+---
+
+Russia ended the 72-hour Christmas ceasefire almost to the minute on December 26, striking Kyiv's power infrastructure with what Ukrainian officials described as North Korean-supplied ballistic missiles. Mayor Vitali Klitschko confirmed strikes on the capital; at least four people were killed in separate attacks across the country. Ukrainian intelligence stated that the missiles were KN-23 or KN-24 variants supplied by Pyongyang under the military cooperation agreement concluded between Kim Jong-un and Vladimir Putin in 2024. The strikes followed earlier Russian attacks on a Kyiv power plant, with Kyiv's mayor urging residents to prepare for electricity rationing through the winter. Western governments condemned the attacks, while Zelensky renewed his calls for additional air-defence systems and long-range strike authorisation.
+
+## The received wisdom
+
+The mainstream Western interpretation frames these strikes as a straightforward Russian war crime and an example of Kremlin cynicism — using a religious ceasefire as a tactical pause before resuming the bombardment. Commentators across the European and American press emphasise the humanitarian consequences: power outages in winter, civilian casualties, the deliberate targeting of energy infrastructure as a form of psychological warfare against the Ukrainian population. The involvement of North Korean missiles is noted but typically treated as an adjunct — evidence of Russia's international isolation and the lengths to which Moscow must go to replenish its depleted arsenal. The progressive policy prescription flows naturally from this framing: more Western aid, faster, with fewer restrictions on how Ukraine may use it.
+
+There is real force to this reading. Russia is indeed struggling to sustain its own industrial production of precision munitions. Its willingness to source weapons from one of the world's most isolated regimes does betray a kind of desperation. And the humanitarian costs of targeting Ukrainian energy infrastructure in winter are undeniably severe.
+
+## A different read
+
+What the mainstream framing tends to obscure is the structural novelty of the arrangement: for the first time since the Korean War, North Korean military hardware is being deployed in a major conventional conflict against a Western-backed adversary on European soil. That is not a footnote. It is a development that should force a wholesale reconsideration of how we think about deterrence, alliance systems, and the geography of great-power competition.
+
+The Putin-Kim axis, formalised at their June 2024 summit and deepened through the subsequent military cooperation treaty, represents something more durable than a one-off transaction. North Korea receives hard currency, food, energy, and — critically — the battlefield data that its engineers need to refine their ballistic missile programme. Russia receives a steady supply of artillery shells and now apparently missiles that allow it to husband its own more sophisticated inventory. Both sides get what they need; neither is desperate. This is an alliance of mutual convenience that has outlasted the initial Western assumption that it would collapse under the weight of its own contradictions.
+
+The historical parallel worth considering is not, as some analysts suggest, the Iran-Contra years or the Cold War proxy struggles, but rather the final phase of the First World War, when Germany found itself drawing on the resources of its increasingly exhausted Ottoman and Austro-Hungarian partners even as it sensed the strategic initiative slipping away. The difference — and it is a crucial one — is that North Korea is not exhausted. Its missile and artillery production capacity appears to have been substantially expanded since 2022, and Kim Jong-un has every incentive to keep the pipeline flowing as long as the war continues.
+
+As Niall Ferguson has argued, great-power conflicts in the twenty-first century are rarely bilateral; they tend to involve coalitions that form in unexpected ways. The [Ukraine accusations of North Korean missile use](https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss) confirm that the West is now effectively fighting, at one remove, a coalition that spans Moscow and Pyongyang. That changes the calculus considerably.
+
+What it means in practice is that Western policy-makers can no longer treat the Ukraine war and the North Korea problem as separate files on separate desks. The sanctions regime against Pyongyang was already under severe strain; the weapons transfers make a mockery of Security Council resolutions that Russia itself vetoes. And the intelligence-sharing dimension — North Korean engineers presumably studying the performance of their own weapons in real combat conditions — amounts to an inadvertent Western subsidy of Kim's military modernisation.
+
+The [Guardian's coverage of the post-ceasefire Kyiv strikes](https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia) correctly notes that the resumption was predictable. What it does not adequately address is what the specific character of the weapons tells us about the war's trajectory. The ceasefire was always a tactical pause; the North Korean missiles are a strategic signal about the depth of Russia's new alliance system. Western commentators who continue to treat this as a bilateral European conflict are, with the best of intentions, misreading the board.
+
+There is also a secondary lesson about deterrence. The Christmas ceasefire was brokered under heavy diplomatic pressure and publicised in advance. It was, in retrospect, an invitation to Russia to husband its most capable munitions, re-target, and strike decisively once it lapsed. The lesson — that publicised, unverified ceasefires without enforcement mechanisms primarily benefit the side with less concern for international opinion — ought to inform any future negotiating framework. As Zelensky himself has repeatedly warned, [the threat of massive Russian strikes](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss) has not diminished; if anything, the holiday pause allowed Russia to plan more effectively.
+
+## What to watch
+
+Watch whether Western governments move to formally designate the Kim-Putin military cooperation as grounds for new secondary sanctions on third-party entities supplying North Korea with components. Watch also for Kyiv's energy grid: the targeting of power infrastructure follows a now-established Russian pattern of attempting to collapse civilian morale before any spring offensive. The more immediate signal will be whether France and Germany accelerate or further delay the delivery of promised air-defence batteries. Finally, watch how South Korea responds — Seoul has been restrained in its public statements about the weapons transfers, but the domestic political pressure to respond more forcefully is building, and any shift in South Korean policy toward Ukraine could significantly alter the alliance dynamics across both theatres.
+
+-- J
